@@ -1,0 +1,80 @@
+
+.form-overlay {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  z-index: 1000;
+}
+.addamountbtn{
+  padding: 10px 0px;
+}
+.form-popup input,select{
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: none;
+  width: 30vw;
+  height: 5vh;
+  padding: 5px 7px;
+  border-radius: 10px;
+  cursor: pointer;
+  
+}
+.pad{
+    padding: 10px;
+}
+.closebtn{
+  margin-left: auto;
+  position: relative;
+  
+}
+
+.form-popup {
+  width: 35vw;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+
+  background: #151515;
+  border-radius: 15px;
+
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.15);
+}
+
+.formbtn{
+  cursor: pointer;
+  background: var(--accent);
+  color: #0f1115;
+  border: none;
+  padding: 10px ;
+  border-radius: 10px;
+  margin-top: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  transition: box-shadow 0.3s ease;
+}
+.formbtn:hover{
+  box-shadow:
+        0 0 20px  #39d98930,
+        0 0 20px #39d98930,
+        0 0 20px #39d98930;
+}
+@media (max-width:720px){
+  .form-popup{
+    width: 70vw;
+  }
+  .form-popup input{
+  min-width: 100%;
+  height: 5vh;
+  padding: 5px 7px;
+  border-radius: 10px;
+  cursor: pointer;
+  
+}
+}

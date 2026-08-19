@@ -1,0 +1,44 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+  --bg-main: #0f1115;
+  --bg-secondary: #171a21;
+  --bg-card: #1d2129;
+  --bg-expense: #15181e;
+  --bg-input: #242933;
+
+  --border: #303642;
+
+  --text-primary: #f5f7fa;
+  --text-secondary: #a7afbd;
+  --text-muted: #707987;
+
+  --accent: #39d98a;
+  --danger: #ff5c67;
+  --warning: #ffc857;
+}
+.expensecard{
+    min-width: 30%;
+    height: 200px;
+    background-color: var(--bg-expense);
+    border-radius: 10px;
+    flex-direction: column;
+}
+.expensecard button{
+  background-color: #ff5c67;
+}
+.carddata{
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .expensecard{
+    min-width: 100%;
+    min-height: 20vh;
+  }
+}
