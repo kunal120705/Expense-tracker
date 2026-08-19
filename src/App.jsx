@@ -79,7 +79,7 @@ function App() {
                     <div className="form-popup">
                       <div className='closebtn'>
                         <button className="close btn-style" onClick={() => setshowtotalamount(false)}>x</button></div>
-                      <Addamount  addamount1={addamount1} closeForm={() => setform(false)} />
+                      <Addamount  addamount1={addamount1} closeform={() => setshowtotalamount(false)} />
                     </div>
                   </div> }
                   <button className="clearamount btn-style pad" onClick={()=>settotalamount(0)}>Clear Amount</button>

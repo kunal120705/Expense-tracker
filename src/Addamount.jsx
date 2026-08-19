@@ -1,13 +1,13 @@
 import React ,{useState} from 'react'
 import "./form.css"
 
-const Addamount = ({addamount1}) => {
+const Addamount = ({addamount1,closeform}) => {
     const [totalamount1,settotalamount1] = useState()
     const handleamount=(e)=>{
         e.preventDefault();
 
         addamount1(totalamount1);
-        closeForm();
+        closeform();
     }
   return (
     <div>
