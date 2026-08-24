@@ -11,6 +11,7 @@ const ExpenseForm = ({ addExpense , closeForm}) => {
         e.preventDefault();
 
         const expense = {
+            id: Date.now(),
             title: title,
             amount: amount,
             category: category,

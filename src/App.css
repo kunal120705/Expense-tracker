@@ -132,9 +132,15 @@ button:hover{
         0 0 20px #39d98930,
         0 0 20px #39d98930;
 }
+.filterselect{
+  width: 100px;
+  margin: 0 20px;
+}
 
 @media (max-width: 900px) {
-
+  .filterselect{
+    margin: 0;
+  }
   .main {
     padding: 15px;
   }
